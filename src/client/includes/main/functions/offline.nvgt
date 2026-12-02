@@ -188,6 +188,7 @@ bool offline_session(const string &in profile_name)
 		dlgmessage(offline_error + " Press enter to continue.");
 		return false;
 	}
+	clear_all_buffers(); // a fresh start: drop anything an earlier online (or offline) session left in the buffers, including the all buffer's copies
 	string account_name = name;
 	name = profile_name;
 	justregistered = false;
